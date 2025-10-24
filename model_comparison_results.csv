@@ -1,0 +1,4 @@
+Model,Accuracy,Precision,Recall,F1-Score
+KNN,0.9808,0.9599,0.9599,0.9599
+SVM (Linear),0.9895,0.9816,0.9745,0.978
+Logistic Regression,0.9817,0.9847,0.938,0.9607
