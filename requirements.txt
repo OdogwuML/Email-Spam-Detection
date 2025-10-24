@@ -1,0 +1,20 @@
+# Core data and math libraries
+pandas
+numpy
+
+# Visualization
+matplotlib
+seaborn
+wordcloud
+
+# Natural Language Processing
+nltk
+
+# Machine Learning
+scikit-learn
+
+# Optional: Jupyter support (for %matplotlib inline)
+jupyter
+
+# Dataset
+kaggle
